@@ -100,7 +100,7 @@ skipped_pixels = 0
 checkpoint_interval = 10000
 
 try:
-    with open("error_log.txt", "a") as error_log:
+    with open("./output/error_log.txt", "a") as error_log:
         with open(output_path, mode=mode, newline="") as csvfile:
             fieldnames = [
                 "x_min", "y_min", "x_max", "y_max",

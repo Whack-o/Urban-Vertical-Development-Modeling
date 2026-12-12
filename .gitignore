@@ -241,7 +241,19 @@ data/buildings/*
 data/boundaries/*
 !data/boundaries/.gitkeep
 
+data/inputs/*
+!data/inputs/.gitkeep
+
+data/geotiff/*
+!data/geotiff/.gitkeep
+
+data/grids/*
+!data/grids/.gitkeep
+
+data/models/*
+!data/models/.gitkeep
+
 output/*
 !output/.gitkeep
 
-error_log.txt
+test.py
